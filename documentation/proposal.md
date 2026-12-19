@@ -4,11 +4,11 @@ Student: Adam Yachkouri · BUAN 314-370
 
 ## Three business problem statements (student-authored)
 
-The statements below come from the student's own drafts recorded in documentation/prompt_log.md (2026-12-16), with "rap" replaced by "hip-hop" after the student approved that scope change. Wording edits the student has not yet confirmed are marked.
+The statements below come from the student's own drafts recorded in documentation/prompt_log.md (2026-12-16), with "rap" replaced by "hip-hop" after the student approved that scope change. The student approved the final predictive wording on 2026-12-18.
 
 **Descriptive.** Artists and A&Rs want to understand which musical characteristics are associated with hip-hop song popularity by examining Spotify popularity score (0–100) within the Spotify Tracks Dataset to inform artistic production decisions.
 
-**Predictive.** On the day of recording, an artist or A&R wants two estimates from musical characteristics known or planned at that moment: the track's Spotify popularity score (0–100 points; regression problem) and whether it will reach a score of at least 58, the hip-hop median (yes or no; classification problem). <!-- [STUDENT: confirm this is your final wording; built from your 2026-12-16 draft plus the approved median target.] -->
+**Predictive.** On the day of recording, an artist or A&R wants two estimates from musical characteristics known or planned at that moment: the track's Spotify popularity score (0–100 points; regression problem) and whether it will reach a score of at least 58, the hip-hop median (yes or no; classification problem).
 
 **Prescriptive.** Given a predetermined instrumental, a recording artist or A&R needs to determine which controllable musical characteristics to emphasize or de-emphasize to maximize predicted Spotify popularity score.
 
