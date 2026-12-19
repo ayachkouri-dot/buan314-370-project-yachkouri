@@ -52,6 +52,8 @@ output/figures/      every figure (PNG and PDF)
 report/static/       LaTeX source for Overleaf (main.tex, sections/, tables/, figures/)
 report/report.pdf    compiled static report
 docs/index.html      interactive report (one hand-written HTML file; GitHub Pages)
+presentation/        not required (presentation waived by the instructor)
+CLAUDE.md            standing rules for AI assistants in this project
 scratch/             quick trials (not in Git)
 ```
 
