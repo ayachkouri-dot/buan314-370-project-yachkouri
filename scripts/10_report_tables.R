@@ -377,7 +377,7 @@ write_table(
   cbind(esc(sub("^[0-9]\\. ", "", sc$Case)), sc$explicit_binary, f(sc$acousticness, 3),
         f(sc$danceability, 3), f(sc$duration_minutes, 2), ifelse(sc$mode == 0, "Minor", "Major"),
         f(sc$energy, 2), f(sc$Predicted_popularity, 1), f(sc$Predicted_probability_high, 3)),
-  "p{3.4cm}rrrrlrrr", "Scenario predictions from both models (no value lies outside the observed range)",
+  "p{2.9cm}rrrrlrrr", "Scenario predictions from both models (no value lies outside the observed range)",
   "tab:scenarios", "\\footnotesize"
 )
 

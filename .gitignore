@@ -20,3 +20,6 @@ report/overleaf_upload.zip
 renv/library/
 *.key
 *.pem
+report/static/main.pdf
+report/static/*.fdb_latexmk
+report/static/*.fls
