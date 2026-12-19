@@ -31,7 +31,7 @@ The provisional scorecard from 2026-12-16 is kept in documentation/viability_scr
 | Criterion | Status | Evidence or resolution |
 |---|---|---|
 | Access | Pass | Downloaded by the student with scripts/01_download.R; SHA-256 matches the publisher's file. |
-| License | Pass (concern noted) | Publisher label: BSD. Full terms UNVERIFIED, so the raw file is kept out of the repository and a download script is shipped instead (course rule: this is a pass). |
+| License | Pass (concern noted) | Publisher label: BSD. The variant and full terms are not stated by the publisher, so the raw file is kept out of the repository and a download script is shipped instead (course rule: this is a pass). |
 | Relevance | Pass | Contains the outcome (popularity), both targets (popularity; popularity ≥ 58) and plausible drivers (explicit status, acousticness, danceability and others). |
 | Granularity | Pass | After removing 9 redundant IDs, one row = one unique hip-hop track. |
 | Size | Pass | 991 tracks (≥ 500). |
