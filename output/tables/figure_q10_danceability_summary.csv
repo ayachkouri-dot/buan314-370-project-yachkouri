@@ -1,0 +1,3 @@
+"N","Mean_danceability","Mean_popularity","Pearson_correlation","Explicit_status"
+314,0.776652866242038,23.6305732484076,-0.170344151867332,"Explicit"
+677,0.71705317577548,44.7858197932053,-0.25111067831879,"Not explicit or unknown"

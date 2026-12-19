@@ -1,0 +1,22 @@
+Software versions used to produce this project
+Recorded: 2026-12-18
+
+R version 4.6.1 (2026-06-24)
+Platform: aarch64-apple-darwin23
+
+Packages loaded by the scripts:
+  ggplot2 4.0.3
+  plotly 4.12.1
+  htmlwidgets 1.6.4
+  colorspace 2.1.4
+  jsonlite 2.0.0
+  renv 1.3.1
+
+Packages checked by scripts/00_setup.R (installed, not loaded):
+  tidyverse 2.0.0
+  janitor 2.2.1
+Base packages also used: tools, stats, utils, graphics, grDevices.
+
+To restore the exact versions: install R and the renv package, open the
+project, and run renv::restore(). renv reads renv.lock and installs the
+listed versions into a project library without touching other projects.

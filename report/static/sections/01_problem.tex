@@ -1,0 +1,11 @@
+\section{Business problem}
+\label{sec:problem}
+Recording artists and the A\&R staff who advise them make many artistic choices before a track is released, often with an instrumental already chosen. This report asks which measurable musical characteristics go together with higher Spotify popularity among hip-hop tracks, and how well those characteristics alone can predict popularity.
+
+\paragraph{Descriptive.} Artists and A\&Rs want to understand which musical characteristics are associated with hip-hop song popularity by examining Spotify popularity score (0--100) within the Spotify Tracks Dataset to inform artistic production decisions.
+
+\paragraph{Predictive.} On the day of recording, an artist or A\&R wants two estimates from musical characteristics known or planned at that moment: the track's Spotify popularity score (0--100 points; the regression problem) and whether it will reach a score of at least \PopMedian, the hip-hop median (yes or no; the classification problem).
+
+\paragraph{Prescriptive.} Given a predetermined instrumental, a recording artist or A\&R needs to determine which controllable musical characteristics to emphasize or de-emphasize to maximize predicted Spotify popularity score.
+
+This report carries out the descriptive statement in full (Section~\ref{sec:eda}) and makes a first pass at the predictive statement (Section~\ref{sec:models}). The prescriptive statement remains a proposal (Section~\ref{sec:next}).

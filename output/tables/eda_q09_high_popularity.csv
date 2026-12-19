@@ -1,0 +1,5 @@
+"Variable","Category","Total_tracks","Highly_popular_tracks","Below_median_tracks","High_popularity_percent","Small_group"
+"Explicit status","Explicit",314,90,224,28.6624203821656,FALSE
+"Explicit status","Not explicit or unknown",677,418,259,61.7429837518464,FALSE
+"Musical mode","Major",475,211,264,44.421052631579,FALSE
+"Musical mode","Minor",516,297,219,57.5581395348837,FALSE

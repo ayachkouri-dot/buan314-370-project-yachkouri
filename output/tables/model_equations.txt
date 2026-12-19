@@ -1,0 +1,2 @@
+popularity_hat = 60.981 - 14.818 x explicit_binary + 34.144 x acousticness - 45.468 x danceability + 0.114 x duration_minutes - 1.738 x mode + 13.245 x energy
+high_popularity_hat = 0.9003 - 0.2462 x explicit_binary + 0.3660 x acousticness - 0.6496 x danceability + 0.0166 x duration_minutes - 0.0657 x mode + 0.1045 x energy

@@ -1,0 +1,15 @@
+\section{Preparing the data}
+\label{sec:prep}
+Every step was approved by the student before a script carried it out, and each step is logged with its row count (Table~\ref{tab:wrangling}). The decisions that matter most are:
+
+\begin{itemize}
+  \item \textbf{Scope to hip-hop.} Keeping only tracks labeled hip-hop reduced \NRaw{} rows to \NHipHopRaw.
+  \item \textbf{Remove redundant track IDs.} \NDuplicates{} hip-hop rows repeated a track ID with identical values in every column, so only the first copy of each was kept, leaving \NTracks{} tracks.
+  \item \textbf{Keep zero popularity scores.} \NZero{} tracks (\PctZero\%) have a score of zero. Zero is a valid documented score, so these rows were kept; Section~\ref{sec:eda} tests how much they move the results.
+  \item \textbf{Keep instrumentalness without a cutoff.} A threshold could wrongly drop vocal tracks, so no track was removed for being instrumental.
+  \item \textbf{Keep unusual time signatures, but not as a predictor.} \NTimeSigOne{} tracks carry a time-signature code of 1, outside the documented range. They were kept, and time signature was excluded from the models.
+  \item \textbf{Create the targets.} Duration was converted to minutes, and \texttt{high\_popularity} was coded 1 when popularity is at least the median of \PopMedian{} (\NHigh{} tracks) and 0 otherwise (\NBelow{} tracks).
+\end{itemize}
+No values were missing. An independent validation script passed all \NValidation{} of its checks (one with a documented exception), including the unchanged raw file and the row accounting.
+
+\input{tables/wrangling}

@@ -1,0 +1,7 @@
+\section{Data}
+\label{sec:data}
+The data are the Spotify Tracks Dataset published on Hugging Face by Maharshi Pandya \citep{pandya2023spotify}, collected with the Spotify Web API \citep{spotifyapi}. The file was downloaded by script from a pinned repository revision; its SHA-256 fingerprint matches the publisher's file. The raw file holds \NRaw{} track--genre rows, \NRawCols{} columns and \NGenres{} genre labels, fewer than the publisher describes. The publisher does not state the collection period, the sampling procedure or the geographic coverage, so the data describe a sample of tracks and not all of Spotify.
+
+One row of the processed data is one unique track labeled \emph{hip-hop} in this dataset. The label is the dataset's own genre assignment, used here in place of ``rap''. After preparation (Section~\ref{sec:prep}) the data hold \NTracks{} tracks and \NVariables{} variables. Table~\ref{tab:keyvars} lists the variables used in the models; the full codebook is in Appendix~\ref{app:codebook}.
+
+\input{tables/key_variables}

@@ -1,0 +1,88 @@
+\section{Exploratory analysis}
+\label{sec:eda}
+The descriptive statement was broken into \NSubQuestions{} sub-questions. For each, the student wrote an expectation before the cleaned data were analyzed, and a finding afterwards. The findings below are quoted from the student's exploration plan (documentation/eda\_plan.md). All results describe association in these \NTracks{} tracks, not cause.
+
+\subsection{How are popularity scores distributed? (Q1)}
+Figure~\ref{fig:q01} shows two separate clusters: a pile of scores at or near zero and a broad group in the upper half of the scale; only \NMidScores{} tracks score between 10 and 54. The mean is \PopMean{} and the median \PopMedian{} (standard deviation \PopSD; $n=\NTracks$).
+
+\emph{Finding (student):} \FoundA
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figure_q01_popularity.pdf}
+\caption{Distribution of Spotify popularity scores, one-point bins. Dashed line: median. Source: Spotify Tracks Dataset; $n=\NTracks$.}
+\label{fig:q01}
+\end{figure}
+
+\subsection{How are the musical characteristics distributed? (Q2--Q3)}
+\emph{Finding (student, Q2):} \FoundB
+
+\emph{Finding (student, Q3):} \FoundC
+
+\subsection{Do explicit tracks have different popularity? (Q4, Q9)}
+Figure~\ref{fig:q04} compares the two explicit-status groups. Explicit tracks (\NExplicit) average \MeanExplicit{} points with a median of \MedianExplicit; tracks not marked explicit or with unknown status (\NNotExplicit) average \MeanNotExplicit{} with a median of \MedianNotExplicit.
+
+\emph{Finding (student, Q4):} \FoundD
+
+\emph{Finding (student, Q9):} \FoundI
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figure_q04_explicit_popularity.pdf}
+\caption{Popularity by explicit status. Boxes: quartiles and median; diamonds: means. $n=\NTracks$ (\NExplicit{} explicit, \NNotExplicit{} not explicit or unknown).}
+\label{fig:q04}
+\end{figure}
+
+\subsection{Are more acoustic tracks more popular? (Q6)}
+Figure~\ref{fig:q06} plots acousticness against popularity, with explicit status shown by color and shape. The overall correlation is \rAcoustic; within groups it is \rAcousticExplicit{} for explicit tracks and \rAcousticNot{} for the others, so the positive pattern holds in both groups.
+
+\emph{Finding (student):} \FoundF
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figure_q06_acousticness_popularity.pdf}
+\caption{Acousticness and popularity, by explicit status, with an overall least-squares line. $n=\NTracks$.}
+\label{fig:q06}
+\end{figure}
+
+\subsection{Danceability, duration and other characteristics (Q5, Q7, Q8, Q10)}
+\emph{Finding (student, Q5):} \FoundE
+
+\emph{Finding (student, Q7):} \FoundG
+
+\emph{Finding (student, Q8):} \FoundH
+
+Figure~\ref{fig:q10} examines whether the danceability pattern holds within each explicit-status group (correlations \rDanceExplicit{} and \rDanceNot).
+
+\emph{Finding (student, Q10):} \FoundJ
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figure_q10_danceability_by_explicit.pdf}
+\caption{Danceability and popularity in separate panels for each explicit-status group, on identical axes, with least-squares lines. $n=\NTracks$.}
+\label{fig:q10}
+\end{figure}
+
+\subsection{Do zero scores change the findings? (Q11)}
+\NZero{} tracks score zero: \ZeroPctExplicit\% of explicit tracks and \ZeroPctNot\% of the others. Figure~\ref{fig:q11} repeats the explicit-status comparison with zero scores temporarily set aside (\NPositive{} tracks). The gap falls from \GapAll{} to \GapPositive{} points.
+
+\emph{Finding (student):} \FoundK
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figure_q11_sensitivity.pdf}
+\caption{Average popularity by explicit status, all tracks ($n=\NTracks$) and positive scores only ($n=\NPositive$).}
+\label{fig:q11}
+\end{figure}
+
+\subsection{Which characteristics correlate most with popularity? (Q12)}
+Figure~\ref{fig:q12} is the correlation matrix of the numeric characteristics, mode and explicit status. With popularity, the strongest correlations are explicit status (\rExplicit), acousticness (\rAcoustic) and danceability (\rDance). With the yes-or-no target the same three lead: \rbExplicit, \rbAcoustic{} and \rbDance. Among the characteristics themselves the strongest pair is energy and loudness (\rEnergyLoudness).
+
+\emph{Finding (student):} \FoundL
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.78\textwidth]{figure_q12_correlation.pdf}
+\caption{Pearson correlation matrix; color scale centered on zero. Explicit coded 1 = explicit; mode coded 1 = major. $n=\NTracks$.}
+\label{fig:q12}
+\end{figure}

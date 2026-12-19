@@ -1,0 +1,5 @@
+"Sample","Explicit_status","N","Mean_popularity"
+"All tracks","Explicit",314,23.6305732484076
+"All tracks","Not explicit or unknown",677,44.7858197932053
+"Positive scores only","Explicit",150,49.4666666666667
+"Positive scores only","Not explicit or unknown",558,54.336917562724

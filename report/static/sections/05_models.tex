@@ -1,0 +1,64 @@
+\section{Predictive models}
+\label{sec:models}
+Both sub-specifications of the predictive statement are handled with ordinary least squares, fitted to all \NTracks{} tracks and judged on those same tracks. No rows were left out for missing values. The student chose the six predictors and wrote the expected direction of each before fitting (documentation/model\_plan.md):
+
+\begin{itemize}
+\item \textbf{Explicit status} (1 = explicit; compared with not explicit or unknown): expected negative.
+\item \textbf{Acousticness} (0--1 index): expected positive.
+\item \textbf{Danceability} (0--1 index): expected negative.
+\item \textbf{Duration} (minutes): expected slightly positive.
+\item \textbf{Mode} (1 = major; compared with minor): expected negative, i.e.\ minor higher.
+\item \textbf{Energy} (0--1 index): expected weakly positive.
+\end{itemize}
+They are the variables most correlated with popularity in Figure~\ref{fig:q12}, plus energy, which the student expected to matter. No two predictors are correlated above \MaxPredictorCor{} in absolute value. Explicit status is known when lyrics are written and mode is largely set by the chosen instrumental; acousticness, danceability and energy are measured on the finished track, so on recording day they must be planned or estimated values. Table~\ref{tab:estimates} gives the estimates of both models and Table~\ref{tab:directions} compares each sign with the student's expectation.
+
+\input{tables/model_estimates}
+\input{tables/directions}
+
+\subsection{Regression problem: popularity score}
+The fitted equation is
+\begin{align}
+\widehat{\text{Popularity}} &= \EqOne \label{eq:m1}
+\end{align}
+\StudentModelOne{}
+
+The model explains \MOneRsqPct\% of the variation in popularity ($R^2=\MOneRsq$), and a typical prediction misses by \MOneRMSE{} points (root mean squared error; $n=\NTracks$). Figure~\ref{fig:m1pa} shows that predictions stay in a narrow band while actual scores sit either near zero or in the upper half of the scale; Figure~\ref{fig:m1res} shows the resulting two bands of errors.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figure_m1_predicted_actual.pdf}
+\caption{Model 1: actual against predicted popularity. Dashed line: perfect prediction. $n=\NTracks$.}
+\label{fig:m1pa}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figure_m1_residuals.pdf}
+\caption{Model 1: prediction error (actual minus predicted) against the prediction. $n=\NTracks$.}
+\label{fig:m1res}
+\end{figure}
+
+\subsection{Classification problem: popularity of at least \PopMedian}
+The linear probability model is
+\begin{align}
+\widehat{P}(\text{Popularity} \geq \PopMedian) &= \EqTwo \label{eq:m2}
+\end{align}
+\StudentModelTwo{}
+
+$R^2$ is \MTwoRsq. Predicted probabilities range from \MTwoMinProb{} to \MTwoMaxProb; \MTwoOutside{} predictions (\MTwoOutsidePct\%) fall outside 0 to 1 (\MTwoBelowZero{} below 0, \MTwoAboveOne{} above 1). They are reported as they are, not trimmed. The average predicted probability, \MTwoMeanProb, equals the share of high-popularity tracks, \MTwoShareYes, as least squares guarantees. Calling a prediction of 0.5 or more a ``yes'', the model classifies \MTwoCorrect{} of \NTracks{} tracks correctly (\MTwoAccuracy\%, Table~\ref{tab:confusion}), against \MTwoBaseline\% from always guessing the more common category. Figure~\ref{fig:m2} shows how the predicted probabilities of the two actual groups overlap.
+
+\input{tables/confusion}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figure_m2_probability.pdf}
+\caption{Model 2: predicted probability for tracks that actually scored below the median (top) and at or above it (bottom). Dashed line: 0.5 cutoff. $n=\NTracks$.}
+\label{fig:m2}
+\end{figure}
+
+\subsection{Scenario predictions}
+Table~\ref{tab:scenarios} gives both models' predictions for the three cases the student chose. Median values are used for characteristics a case does not vary; no value lies outside the range seen in the data. A typical explicit track is predicted at \ScenPopOne{} points with a \ScenProbPctOne\% probability of reaching \PopMedian; the same track not marked explicit at \ScenPopTwo{} points (\ScenProbPctTwo\%); and an acoustic-leaning, less danceable non-explicit track at \ScenPopThree{} points (\ScenProbPctThree\%).
+
+\input{tables/scenarios}
+
+\StudentModelReading{}

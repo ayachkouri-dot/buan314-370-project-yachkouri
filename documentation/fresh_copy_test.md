@@ -1,0 +1,84 @@
+# Fresh-copy test (Prompt 9.3)
+
+Date: 2026-12-18 18:34. Method: every file in the Git index was copied (git checkout-index) into an empty temporary folder outside the project; nothing else was copied. The raw data were therefore absent and were downloaded by scripts/scripts:01_download.R from the pinned revision (checksum verified). scripts/run_all.R ran all 13 scripts with no edits in 17.7 seconds. Packages came from this computer's library (same versions as renv.lock); renv::restore() was not exercised.
+
+| Output file | Fresh copy matches |
+|---|---|
+| data/processed/hiphop_clean.csv | yes |
+| docs/index.html | yes |
+| documentation/codebook.csv | yes |
+| documentation/codebook.md | yes |
+| documentation/codebook_range_audit.csv | yes |
+| documentation/data_audit.md | yes |
+| documentation/data_provenance.md | NO |
+| documentation/eda_plan.csv | yes |
+| documentation/eda_plan.md | yes |
+| documentation/interactive_plan.md | yes |
+| documentation/model_plan.md | yes |
+| documentation/postmortem.md | yes |
+| documentation/postmortem_evidence.md | yes |
+| documentation/prompt_log.md | yes |
+| documentation/proposal.md | yes |
+| documentation/student_interpretations.md | yes |
+| documentation/viability_screen.md | yes |
+| documentation/wrangling_log.csv | yes |
+| documentation/wrangling_log.md | yes |
+| output/figures/eda_q12_correlation_heatmap.png | yes |
+| output/figures/figure_m1_predicted_actual.png | yes |
+| output/figures/figure_m1_residuals.png | yes |
+| output/figures/figure_m2_probability.png | yes |
+| output/figures/figure_q01_popularity.png | yes |
+| output/figures/figure_q04_explicit_popularity.png | yes |
+| output/figures/figure_q06_acousticness_popularity.png | yes |
+| output/figures/figure_q10_danceability_by_explicit.png | yes |
+| output/figures/figure_q11_sensitivity.png | yes |
+| output/figures/figure_q12_correlation.png | yes |
+| output/figures/palette_preview.png | yes |
+| output/tables/eda_q01_popularity.csv | yes |
+| output/tables/eda_q01_zero_popularity.csv | yes |
+| output/tables/eda_q02_musical_characteristics.csv | yes |
+| output/tables/eda_q03_categories.csv | yes |
+| output/tables/eda_q04_explicit_popularity.csv | yes |
+| output/tables/eda_q05_danceability_popularity.csv | yes |
+| output/tables/eda_q06_acousticness_popularity.csv | yes |
+| output/tables/eda_q07_duration_popularity.csv | yes |
+| output/tables/eda_q08_other_characteristics.csv | yes |
+| output/tables/eda_q09_high_popularity.csv | yes |
+| output/tables/eda_q10_danceability_by_explicit.csv | yes |
+| output/tables/eda_q11_correlation_sensitivity.csv | yes |
+| output/tables/eda_q11_zero_by_explicit.csv | yes |
+| output/tables/eda_q12_correlation_matrix.csv | yes |
+| output/tables/eda_q12_popularity_correlations.csv | yes |
+| output/tables/eda_q12_preview_comparison.csv | yes |
+| output/tables/eda_q12_strong_pairs.csv | yes |
+| output/tables/figure_q01_popularity_frequency.csv | yes |
+| output/tables/figure_q04_explicit_summary.csv | yes |
+| output/tables/figure_q06_acousticness_summary.csv | yes |
+| output/tables/figure_q10_danceability_summary.csv | yes |
+| output/tables/figure_q11_sensitivity_summary.csv | yes |
+| output/tables/figure_q12_correlation_matrix.csv | yes |
+| output/tables/html_data_check.csv | yes |
+| output/tables/model1_popularity_estimates.csv | yes |
+| output/tables/model2_confusion_matrix.csv | yes |
+| output/tables/model2_high_popularity_estimates.csv | yes |
+| output/tables/model_equations.txt | yes |
+| output/tables/model_expected_vs_observed.csv | yes |
+| output/tables/model_fitted_values.csv | yes |
+| output/tables/model_manual_verification.csv | yes |
+| output/tables/model_predictor_correlations.csv | yes |
+| output/tables/model_scenario_arithmetic.txt | yes |
+| output/tables/model_scenarios.csv | yes |
+| output/tables/model_summary.csv | yes |
+| output/tables/report_numbers.csv | yes |
+| output/tables/student_interpretations.csv | yes |
+| output/tables/validation_results.csv | yes |
+| report/static/numbers.tex | yes |
+| report/static/tables/codebook.tex | yes |
+| report/static/tables/confusion.tex | yes |
+| report/static/tables/directions.tex | yes |
+| report/static/tables/key_variables.tex | yes |
+| report/static/tables/model_estimates.tex | yes |
+| report/static/tables/scenarios.tex | yes |
+| report/static/tables/wrangling.tex | yes |
+
+Result: 75 of 76 compared files are byte-identical. The one difference is expected: documentation/data_provenance.md records the local file modification time of the raw download (2026-12-16 in the project, the test date in the fresh copy); every checksum, count and other line matches. PDF figures were not compared byte for byte because PDF files embed their creation time; their PNG twins all match. The temporary folder lives in the session scratch area outside the project.

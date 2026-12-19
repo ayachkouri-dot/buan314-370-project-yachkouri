@@ -1,0 +1,3 @@
+"N","Mean_acousticness","Mean_popularity","Pearson_correlation","Explicit_status"
+314,0.145084372611465,23.6305732484076,0.210688963733719,"Explicit"
+677,0.218274106351551,44.7858197932053,0.256160141340398,"Not explicit or unknown"

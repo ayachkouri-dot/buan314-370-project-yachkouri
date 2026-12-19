@@ -1,0 +1,8 @@
+"Variable","Description","N","Pearson_correlation"
+"loudness","Overall track loudness",991,-0.0939975293829003
+"instrumentalness","Likelihood of absence of vocals",991,0.0704289750475257
+"energy","Perceived intensity and activity",991,0.0697091520270075
+"tempo","Estimated musical tempo",991,0.0449462970651213
+"speechiness","Presence of spoken words",991,0.0363177897014881
+"valence","Musical positivity",991,-0.0189512675138078
+"liveness","Likelihood of a live audience",991,-0.00548487858530587

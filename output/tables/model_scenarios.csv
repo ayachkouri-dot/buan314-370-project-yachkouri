@@ -1,0 +1,4 @@
+"Case","explicit_binary","acousticness","danceability","duration_minutes","mode","energy","Predicted_popularity","Predicted_probability_high","Outside_observed_range"
+"1. Typical explicit track",1,0.126,0.753,3.32008333333333,0,0.69,25.7453057150547,0.338265168318503,FALSE
+"2. Typical non-explicit track",0,0.126,0.753,3.32008333333333,0,0.69,40.5628354770556,0.58445164040245,FALSE
+"3. Acoustic-leaning non-explicit track",0,0.291,0.676,3.32008333333333,0,0.69,49.6975460384138,0.694864304482952,FALSE

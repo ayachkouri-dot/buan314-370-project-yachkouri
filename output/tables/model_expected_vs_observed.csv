@@ -1,0 +1,7 @@
+"Predictor","Expected","Model1_slope","Model1_sign","Model2_slope","Model2_sign","Model1_matches","Model2_matches"
+"explicit_binary","Negative",-14.8175297620009,"Negative",-0.246186472083948,"Negative",TRUE,TRUE
+"acousticness","Positive",34.1436330808989,"Positive",0.366044051833813,"Positive",TRUE,TRUE
+"danceability","Negative",-45.4676766624658,"Negative",-0.649550591271719,"Negative",TRUE,TRUE
+"duration_minutes","Positive",0.113617589252779,"Positive",0.016585134196561,"Positive",TRUE,TRUE
+"mode","Negative",-1.73773313372707,"Negative",-0.0657344630267662,"Negative",TRUE,TRUE
+"energy","Positive",13.245320081823,"Positive",0.104532480604849,"Positive",TRUE,TRUE

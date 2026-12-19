@@ -1,0 +1,7 @@
+"View","Number","From_page_data","From_output_tables","Match"
+"Histogram (Q1)","Mean popularity",38.0827447023209,38.0827447023209,TRUE
+"Box plot (Q4)","Explicit mean popularity",23.6305732484076,23.6305732484076,TRUE
+"Acousticness scatter (Q6)","Track count",991,991,TRUE
+"Explorer default","Correlation popularity-acousticness",0.276729551290141,0.276729551290141,TRUE
+"Model 1 figures","RMSE",29.5361032075629,29.5361032075629,TRUE
+"Model 2 figure","Mean predicted probability",0.512613521695257,0.512613521695257,TRUE
