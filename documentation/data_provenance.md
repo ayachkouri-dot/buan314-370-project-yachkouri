@@ -14,7 +14,7 @@
 
 ## Data Acquisition
 - Downloaded during project session: December 16, 2026
-- Exact original download time: UNVERIFIED
+- Exact original download time: not recorded separately; the local file modification time below is the time the file was written by the download script.
 - Download script: scripts/01_download.R
 - Local file modification time: 2026-12-16 19:44:42.93946
 
@@ -40,16 +40,17 @@
 
 ## Known Limitations
 - The dataset is not a census of all Spotify tracks.
-- The exact sampling procedure is UNVERIFIED.
-- The original data collection period is UNVERIFIED.
-- Geographic coverage is UNVERIFIED.
+- Collection method stated by the publisher: Spotify Web API and Python (dataset card, revision 635b034).
+- Sampling procedure: not stated by the publisher (dataset card checked at revision 635b034).
+- Data collection period: not stated by the publisher.
+- Geographic coverage (Spotify market): not stated by the publisher.
 - The publisher describes 125 genres, but the file contains 114.
 - Popularity scores can change over time.
 - Popularity is influenced by factors beyond musical characteristics.
 - Eleven hip-hop tracks contain an unusual time signature code.
 - The original values were retained but excluded as predictors.
 - Explicit status False may also include unknown status.
-- Full license terms and their scope are UNVERIFIED.
+- License: the dataset card gives only the label "bsd"; the BSD variant and full license text are not stated by the publisher.
 - Observed associations do not establish causality.
 
 ## Supporting Documentation
