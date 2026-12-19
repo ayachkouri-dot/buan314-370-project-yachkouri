@@ -15,6 +15,10 @@
 # SECTION 1: LOAD INPUTS
 # =====================================================
 
+# Read and write text as UTF-8 even when R runs in a plain "C" locale
+# (keeps characters such as the en dash and R-squared sign intact)
+invisible(suppressWarnings(Sys.setlocale("LC_CTYPE", "en_US.UTF-8")))
+
 library(jsonlite)
 
 hiphop <- read.csv("data/processed/hiphop_clean.csv")

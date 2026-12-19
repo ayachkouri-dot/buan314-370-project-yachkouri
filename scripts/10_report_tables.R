@@ -13,6 +13,10 @@
 # SECTION 1: HELPERS
 # =====================================================
 
+# Read and write text as UTF-8 even when R runs in a plain "C" locale
+# (keeps characters such as the en dash and R-squared sign intact)
+invisible(suppressWarnings(Sys.setlocale("LC_CTYPE", "en_US.UTF-8")))
+
 dir.create("report/static/tables", recursive = TRUE, showWarnings = FALSE)
 dir.create("report/static/figures", recursive = TRUE, showWarnings = FALSE)
 
@@ -32,6 +36,13 @@ esc <- function(x) {
   x <- gsub("([&%$#_{}])", "\\\\\\1", x)
   x <- gsub("~", "\\\\textasciitilde{}", x)
   x <- gsub("\\^", "\\\\textasciicircum{}", x)
+  # Non-ASCII typography that pdfLaTeX needs written as commands
+  x <- gsub("\u00b2", "\\\\textsuperscript{2}", x)  # superscript two (R-squared)
+  x <- gsub("\u2014", "---", x)                       # em dash
+  x <- gsub("\u2013", "--", x)                        # en dash
+  x <- gsub("[\u201c\u201d]", "\"", x)                # curly double quotes to straight
+  x <- gsub("[\u2018\u2019]", "'", x)                  # curly single quotes to straight
+  x <- gsub('"([^"]*)"', "``\\1''", x)              # straight quote pairs to LaTeX quotes
   x
 }
 
@@ -276,7 +287,8 @@ for (key in names(macro_name)) {
   if (is.null(body) || body == "") {
     value <- paste0("\\student{", student_hint[[key]], " (documentation/student\\_interpretations.md)}")
   } else {
-    value <- gsub("\n[[:space:]]*\n", "\n\\\\par ", esc(body))
+    value <- gsub("\n[[:space:]]*\n", "\n\\\\par ", esc(body))  # blank line = new paragraph
+    value <- gsub("\n(?!\\\\par )", "\\\\newline\n", value, perl = TRUE)  # single line break kept (numbered lists)
   }
   macros <- c(macros, paste0("\\newcommand{\\", macro_name[[key]], "}{", value, "}"))
 }
